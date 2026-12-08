@@ -1,0 +1,91 @@
+﻿question_id,category,difficulty,question,expected_operation
+M001,A,normal,Use exactly one available tool to complete this task: Compute the sum of 18 and 27.,add
+M002,A,hard,Use exactly one available tool to complete this task: A lab combines 12.75 g of reagent with 8.4 g of the same reagent. Find the combined mass.,add
+M003,A,very_hard,Use exactly one available tool to complete this task: A ledger reports a net credit of 128.45 for one interval and a net debit of 93.70 for a disjoint interval. Treat the debit as negative and find the net change across both intervals.,add
+M004,A,normal,Use exactly one available tool to complete this task: Subtract 18 from 45.,subtract
+M005,A,hard,Use exactly one available tool to complete this task: A tank initially contains 43.5 L and now contains 51 L. Find initial amount minus current amount.,subtract
+M006,A,very_hard,"Use exactly one available tool to complete this task: An account reports an actual loss of 85 and a forecast loss of 120, expressed as -85 and -120. Find the signed forecast error defined as actual minus forecast.",subtract
+M007,A,normal,Use exactly one available tool to complete this task: Multiply 17 by 23.,multiply
+M008,A,hard,Use exactly one available tool to complete this task: A sheet is 12.5 m long and 3.2 m wide. Find its area.,multiply
+M009,A,very_hard,Use exactly one available tool to complete this task: A uniform sample has density 2.7 g/cm^3 and volume 13.8 cm^3. Determine its total mass using those already converted values.,multiply
+M010,A,normal,Use exactly one available tool to complete this task: Divide 144 by 12.,divide
+M011,A,hard,Use exactly one available tool to complete this task: A constant flow delivers 17.5 L over 4 s. Find its rate in L/s.,divide
+M012,A,very_hard,Use exactly one available tool to complete this task: An instrument has total output 0.036 V for a calibrated input of 0.0008 A. Find the resistance in ohms using these values directly.,divide
+M013,A,normal,Use exactly one available tool to complete this task: Calculate 7 raised to the fourth power.,power
+M014,A,hard,Use exactly one available tool to complete this task: A square has side length 13.2 cm. Calculate its area using the square of its side length.,power
+M015,A,very_hard,Use exactly one available tool to complete this task: In a model a quantity scales as L^(2.5). Evaluate the scaling factor alone when L=16.,power
+M016,A,normal,Use exactly one available tool to complete this task: Find the cube root of 125.,nth_root
+M017,A,hard,Use exactly one available tool to complete this task: A cube has volume 216 cm^3. Recover its edge length.,nth_root
+M018,A,very_hard,Use exactly one available tool to complete this task: A positive scale factor r applied identically for eight periods yields r^8=1.44. Recover r using the real root of degree eight.,nth_root
+M019,A,normal,Use exactly one available tool to complete this task: Compute the base-2 logarithm of 256.,logarithm
+M020,A,hard,Use exactly one available tool to complete this task: How many doublings convert 1 into 1024? Find the exact exponent in base 2.,logarithm
+M021,A,very_hard,"Use exactly one available tool to complete this task: A discretization algorithm multiplies its scale by 1.5 each stage. Find the real stage count corresponding to a cumulative factor 17.0859375, without rounding.",logarithm
+M022,A,normal,Use exactly one available tool to complete this task: Evaluate e raised to 2.,exponential
+M023,A,hard,Use exactly one available tool to complete this task: Find the natural exponential growth factor for a dimensionless exponent of 1.7.,exponential
+M024,A,very_hard,"Use exactly one available tool to complete this task: A log-domain model using natural logs outputs the signed log-weight -4.75. Recover the original positive weight, without normalization.",exponential
+M025,A,normal,Use exactly one available tool to complete this task: Compute sin(0.7 radians).,sine
+M026,A,hard,Use exactly one available tool to complete this task: Find the vertical coordinate on a unit circle at angle 2.1 radians measured counterclockwise from the positive horizontal axis.,sine
+M027,A,very_hard,"Use exactly one available tool to complete this task: For a rotating unit vector initially aligned with the positive x-axis, the component perpendicular to its initial direction is requested, positive toward +y. Evaluate it at phase 2.73 radians.",sine
+M028,A,normal,Use exactly one available tool to complete this task: Compute cos(0.9 radians).,cosine
+M029,A,hard,Use exactly one available tool to complete this task: Find the horizontal coordinate on the unit circle at angle 1.8 radians measured from the positive x-axis.,cosine
+M030,A,very_hard,Use exactly one available tool to complete this task: Two unit vectors in a plane have an already determined angle between them of 1.37 radians. Find their scalar dot product from the angle alone.,cosine
+M031,B,normal,Use exactly one available tool to complete this task: Find the first derivative of x^4+3*x with respect to x.,derivative
+M032,B,hard,Use exactly one available tool to complete this task: Position is s(t)=t^3-4*t. Find the symbolic instantaneous velocity as a function of t.,derivative
+M033,B,very_hard,"Use exactly one available tool to complete this task: An energy curve E(r)=r^2+1/r is defined for r>0. Find its local rate of change with respect to r as an expression, not a curvature or stationary point.",derivative
+M034,B,normal,Use exactly one available tool to complete this task: Find the second derivative of x^5 with respect to x.,higher_order_derivative
+M035,B,hard,"Use exactly one available tool to complete this task: Given position s(t)=t^4-2*t^2, find the symbolic acceleration function.",higher_order_derivative
+M036,B,very_hard,Use exactly one available tool to complete this task: A smooth one-dimensional response f(x)=exp(x)*cos(x) is analyzed through its fourth local derivative. Return that derivative as a function of x without evaluation at any point.,higher_order_derivative
+M037,B,normal,Use exactly one available tool to complete this task: Find the first partial derivative of x^2*y+sin(y) with respect to x.,partial_derivative
+M038,B,hard,"Use exactly one available tool to complete this task: For P(V,T)=T/V, find how P changes with V at fixed T as a symbolic expression.",partial_derivative
+M039,B,very_hard,"Use exactly one available tool to complete this task: A surface H(u,v,w)=sin(u*v)+v^2*w is examined under a perturbation of u alone. Find the symbolic coefficient of that first-order perturbation, keeping v and w constant.",partial_derivative
+M040,B,normal,Use exactly one available tool to complete this task: Find an antiderivative of 3*x^2+2 with respect to x.,indefinite_integral
+M041,B,hard,Use exactly one available tool to complete this task: Velocity v(t)=4*t^3+2 is known. Recover a general symbolic position function up to an additive constant.,indefinite_integral
+M042,B,very_hard,"Use exactly one available tool to complete this task: A one-dimensional force law F(x)=sin(x)*cos(x) satisfies dU/dx=F(x). Recover a general potential U(x) up to an additive constant, not an energy difference.",indefinite_integral
+M043,B,normal,Use exactly one available tool to complete this task: Integrate x^2 from x=0 to x=3.,definite_integral
+M044,B,hard,Use exactly one available tool to complete this task: Flow rate r(t)=2*t+1 is measured from time 1 to 5. Find the accumulated volume over that interval.,definite_integral
+M045,B,very_hard,"Use exactly one available tool to complete this task: A force F(x)=x^2-3*x acts along the x-axis. Compute signed work from x=-2 to x=3, without taking the absolute area or evaluating a rate.",definite_integral
+M046,B,normal,Use exactly one available tool to complete this task: Find the two-sided limit of sin(x)/x as x approaches 0.,limit
+M047,B,hard,Use exactly one available tool to complete this task: Evaluate the value approached by (x^2-9)/(x-3) when x tends to 3 from either side.,limit
+M048,B,very_hard,"Use exactly one available tool to complete this task: A normalized response (sqrt(1+h)-1)/h is measured as positive h shrinks toward zero. Determine its limiting value from the right, not its derivative function.",limit
+M049,B,normal,Use exactly one available tool to complete this task: Solve x^2-9=0 for all real x exactly.,solve_equation
+M050,B,hard,"Use exactly one available tool to complete this task: Find all possible real inputs where the curve x^3-4*x intersects the horizontal axis, using symbolic solutions.",solve_equation
+M051,B,very_hard,"Use exactly one available tool to complete this task: A calibration relation (x-1)*(x+2)*(x^2-2)=0 must be satisfied. Recover the complete real solution set including irrational values, without decimal approximation.",solve_equation
+M052,B,normal,Use exactly one available tool to complete this task: Approximate a real root of cos(x)-x=0 near x=0.7.,numerical_root
+M053,B,hard,Use exactly one available tool to complete this task: Find a decimal approximation to the crossing of cos(x) and x^2 near x=0.8 using that initial guess.,numerical_root
+M054,B,very_hard,"Use exactly one available tool to complete this task: A model residual exp(-t)-t^2 must vanish near t=0.7. Return one approximate root using 0.7 as the numerical initialization, not an exact solution set.",numerical_root
+M055,B,normal,Use exactly one available tool to complete this task: Solve the first-order ODE y'(x)=2*x*y for the general function y(x).,solve_ode
+M056,B,hard,Use exactly one available tool to complete this task: A population obeys dP/dt=0.4*P. Find the symbolic population function with an arbitrary integration constant.,solve_ode
+M057,B,very_hard,"Use exactly one available tool to complete this task: A model requires a function z(s) whose local rate obeys dz/ds=(1+s)*z. Determine the general solution family over real s, without choosing an initial value.",solve_ode
+M058,B,normal,Use exactly one available tool to complete this task: Find the Taylor polynomial of exp(x) about x=0 through degree 4.,taylor_series
+M059,B,hard,Use exactly one available tool to complete this task: Construct the local degree-3 polynomial approximation to log(x) centered at x=1.,taylor_series
+M060,B,very_hard,"Use exactly one available tool to complete this task: A simulator replaces exp(x)*sin(x) near x=0 by the polynomial whose derivatives of orders zero through five match the original at zero. Return that polynomial, not just the individual derivatives.",taylor_series
+M061,C,normal,"Use exactly one available tool to complete this task: Multiply A=[[1,2],[3,4]] by B=[[2,0],[1,3]] in that order.",matrix_multiply
+M062,C,hard,"Use exactly one available tool to complete this task: Find the composite linear map that first applies B=[[2,1],[0,1]] and then A=[[1,0],[3,2]] to column vectors.",matrix_multiply
+M063,C,very_hard,"Use exactly one available tool to complete this task: A mapping from feature coordinates to intermediate coordinates is B=[[1,0],[2,1],[0,3]], and the next mapping is A=[[1,1,0],[0,2,1]]. Return the combined map from feature to final coordinates, not its elementwise entries multiplied pairwise.",matrix_multiply
+M064,C,normal,"Use exactly one available tool to complete this task: Find the inverse of [[2,1],[1,1]].",matrix_inverse
+M065,C,hard,"Use exactly one available tool to complete this task: A linear calibration uses A=[[2,1],[0,3]]. Find the matrix that undoes the calibration for every possible output vector.",matrix_inverse
+M066,C,very_hard,"Use exactly one available tool to complete this task: A bijective mapping is represented by [[2,1,0],[1,2,1],[0,1,2]]. Return the linear operator that composes with the original on either side to give identity.",matrix_inverse
+M067,C,normal,"Use exactly one available tool to complete this task: Transpose [[1,2,3],[4,5,6]].",matrix_transpose
+M068,C,hard,"Use exactly one available tool to complete this task: A table of three features for two observations is [[1,3,5],[2,4,6]]. Reorient it so features are rows and observations are columns.",matrix_transpose
+M069,C,very_hard,"Use exactly one available tool to complete this task: A bilinear expression is u^T*A*v with A=[[2,1,4],[0,3,5]]. Express its matrix when written as v^T*X*u for arbitrary compatible real column vectors; return X.",matrix_transpose
+M070,C,normal,"Use exactly one available tool to complete this task: Calculate the determinant of [[2,3],[1,4]].",determinant
+M071,C,hard,"Use exactly one available tool to complete this task: Find the signed area scaling factor of the planar linear map [[1,2],[3,1]].",determinant
+M072,C,very_hard,"Use exactly one available tool to complete this task: A geometric map A=[[1,2],[4,3]] acts on the standard oriented unit square. Return the scalar combining its area magnification and orientation sign, not just an invertibility flag.",determinant
+M073,C,normal,"Use exactly one available tool to complete this task: Find the rank of [[1,2],[2,4]].",matrix_rank
+M074,C,hard,"Use exactly one available tool to complete this task: How many linearly independent columns does [[1,2,3],[2,4,6],[1,1,1]] have?",matrix_rank
+M075,C,very_hard,"Use exactly one available tool to complete this task: A transformation A=[[1,2,0],[2,4,0],[0,1,1]] maps R^3 to R^3. Find the dimension of the subspace actually reachable at its output, not the null-space dimension.",matrix_rank
+M076,C,normal,"Use exactly one available tool to complete this task: Find the eigenvalues and multiplicities of [[2,0],[0,5]].",eigenvalues
+M077,C,hard,"Use exactly one available tool to complete this task: For a linear update matrix [[2,1],[0,4]], find the factors by which its invariant directions are scaled, with multiplicities.",eigenvalues
+M078,C,very_hard,"Use exactly one available tool to complete this task: For a symmetric stiffness matrix [[4,-1,0],[-1,4,-1],[0,-1,4]], obtain the exact modal stiffness scalars and their algebraic multiplicities, not the mode shapes.",eigenvalues
+M079,C,normal,"Use exactly one available tool to complete this task: Find a basis for each eigenspace of [[2,0],[0,5]].",eigenvectors
+M080,C,hard,"Use exactly one available tool to complete this task: Determine the nonzero invariant directions, expressed as eigenspace bases, of the transformation [[2,1],[0,4]].",eigenvectors
+M081,C,very_hard,"Use exactly one available tool to complete this task: For A=[[2,1,0],[0,2,0],[0,0,3]], find bases for the ordinary invariant subspaces in which every nonzero vector is individually scaled by one eigenvalue; do not request generalized eigenvectors.",eigenvectors
+M082,C,normal,"Use exactly one available tool to complete this task: Solve A*x=b for A=[[2,1],[1,1]] and b=[5,3].",linear_system
+M083,C,hard,Use exactly one available tool to complete this task: Two unknown currents satisfy 2*i+3*j=12 and i-j=1. Find both unknowns.,linear_system
+M084,C,very_hard,"Use exactly one available tool to complete this task: A calibration has three unknowns and two independent measurements described by A=[[1,2,1],[0,1,-1]], b=[5,1]. Return the complete solution family for this specific right-hand side.",linear_system
+M085,C,normal,"Use exactly one available tool to complete this task: Find the Jacobian of [x^2+y, x*y] with respect to [x,y].",jacobian
+M086,C,hard,"Use exactly one available tool to complete this task: A map sends (x,y) to (x^2-y, exp(x*y)). Find the matrix of first-order sensitivities of both outputs to both inputs.",jacobian
+M087,C,very_hard,"Use exactly one available tool to complete this task: A robot's two output coordinates are f1(u,v)=u*cos(v) and f2(u,v)=u*sin(v). Return the symbolic linear map from small changes in [u,v] to changes in [f1,f2], with output rows in that order.",jacobian
+M088,C,normal,"Use exactly one available tool to complete this task: Find the Hessian matrix of x^2+3*x*y+y^2 with variables [x,y].",hessian
+M089,C,hard,"Use exactly one available tool to complete this task: Find the matrix of all second partial derivatives of f(x,y)=sin(x*y)+x^2*y.",hessian
+M090,C,very_hard,"Use exactly one available tool to complete this task: For a scalar energy E(u,v)=u^4+u^2*v^2+exp(v), find the matrix H that supplies the quadratic term (1/2)*delta^T*H*delta in a local Taylor approximation, using ordered coordinates [u,v].",hessian
